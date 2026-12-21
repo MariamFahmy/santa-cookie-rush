@@ -1,5 +1,4 @@
-# Play:
-https://marieyem.itch.io/santa-cookie-rush
+# Play: https://marieyem.itch.io/santa-cookie-rush
 
 <img width="373" height="414" alt="Screenshot 2026-12-21 110117" src="https://github.com/user-attachments/assets/3a1facad-45b7-45bc-b7dd-9266a5b594df" />
 
