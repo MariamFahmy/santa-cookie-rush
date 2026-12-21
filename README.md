@@ -1,7 +1,7 @@
 # Play: https://marieyem.itch.io/santa-cookie-rush
 # Demo: https://youtu.be/SuthGbZ4BzA
 
-- Made the game framerate-independent using Time.deltaTime and multiplying it by the desired player speed to ensure consistency across different hardware
+- Made the game framerate-independent using Time.deltaTime and multiplying it by the desired player speed to ensure consistent player speed across different hardware
 
 <img width="373" height="414" alt="Screenshot 2026-12-21 110117" src="https://github.com/user-attachments/assets/3a1facad-45b7-45bc-b7dd-9266a5b594df" />
 
