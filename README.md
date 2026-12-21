@@ -1,7 +1,7 @@
 # Play: https://marieyem.itch.io/santa-cookie-rush
 # Demo: https://youtu.be/SuthGbZ4BzA
 
-A game where player plans a path to collect 20 cookies in 7 seconds.
+A game where player plans a path to collect 20 cookies in 7 seconds. Made from scratch for a Christmas-themed game jam.
 
 - Made the game framerate-independent using Time.deltaTime and multiplying it by the desired player speed to ensure consistent player speed across different hardware
 
