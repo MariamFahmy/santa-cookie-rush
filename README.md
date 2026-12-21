@@ -10,10 +10,10 @@
 # Credits
 **Art**: myself 
 ## Music
-Win music: https://cdn.pixabay.com/download/audio/2026/07/29/audio_6b3b29cb40.mp3?filename=emand_edroff-victory-bell-success-fanfare-576275.mp3
+Win music: https://pixabay.com/sound-effects/musical-victory-bell-success-fanfare-576275/
 
-Game over music: https://assets.mixkit.co/active_storage/sfx/213/213.wav
+Game over music: https://mixkit.co/free-sound-effects/game-over/ 
 
-Background music: https://jetta.vgmtreasurechest.com/soundtracks/rush-a-disney-%E2%80%A2-pixar-adventure-windows-xbox-360-xbox-one-gamerip-2012/dikpwtquxs/44.%20Stop%20That%20Chef%21%20%28Part%202%29.mp3
+Background music: Stop that Chef! (Part 2) https://downloads.khinsider.com/game-soundtracks/album/rush-a-disney-%E2%80%A2-pixar-adventure-windows-xbox-360-xbox-one-gamerip-2012
 
-Cookie pick-up sound effect: https://cdn.pixabay.com/download/audio/2022/03/10/audio_49a54d836e.mp3?filename=freesound_community-item-pick-up-38258.mp3
+Cookie pick-up sound effect: https://pixabay.com/sound-effects/film-special-effects-item-pick-up-38258/
