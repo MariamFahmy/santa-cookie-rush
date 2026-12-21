@@ -1,0 +1,4 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Label text="Time Remaining: 0" name="TimeRemainingLabel" style="color: rgb(255, 255, 255); -unity-text-align: upper-center; top: 75px;"/>
+    <ui:Button text="TRY AGAIN" name="RestartButton" style="top: 55%; width: 25%; -unity-text-align: middle-center; align-self: center;"/>
+</ui:UXML>
