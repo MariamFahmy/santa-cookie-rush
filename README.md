@@ -4,6 +4,9 @@
 A game where player plans a path to collect 20 cookies in 7 seconds. Made from scratch for a Christmas-themed game jam.
 
 - Made the game framerate-independent using Time.deltaTime and multiplying it by the desired player speed to ensure consistent player speed across different hardware
+- Added WASD and Arrow keys support
+- Player sprite faces direction of movement
+- UI includes time remaining and a button to play again
 
 <img width="373" height="414" alt="Screenshot 2026-12-21 110117" src="https://github.com/user-attachments/assets/3a1facad-45b7-45bc-b7dd-9266a5b594df" />
 
