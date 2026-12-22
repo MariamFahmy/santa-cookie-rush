@@ -1,4 +1,4 @@
-# Play: https://marieyem.itch.io/santa-cookie-rush
+# Play: https://itch.io/jam/gumpjam-4-krampusnacht/rate/5673914
 # Demo: https://youtu.be/SuthGbZ4BzA
 
 A game where player plans a path to collect 20 cookies in 7 seconds. Made from scratch for a Christmas-themed game jam.
